@@ -4,6 +4,11 @@ A small, dependency-free harness for evaluating taste-based recommenders, LLM-ba
 Extracted from the evaluation approach I use for a movie and TV recommendation product; this repo
 contains **only synthetic data** and none of that product's code.
 
+![How an evaluation run flows: person, golden set, recommender, verify and match checks, score, leaderboard, developer who updates the recommender and runs again](docs/rec-eval-flow.gif)
+
+The same flow as an [MP4](docs/rec-eval-flow.mp4). The profile and titles in the animation are
+illustrative; the control and baseline scores come from the run in `results/`.
+
 ## What it measures
 
 For each taste profile, the recommender sees the "taste" titles and must return 8 titles. Held-out
