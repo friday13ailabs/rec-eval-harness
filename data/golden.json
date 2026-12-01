@@ -1,0 +1,14 @@
+{
+  "note": "Synthetic benchmark. Personas are invented; no real user's library is used.",
+  "profiles": [
+    {"name":"scifi-thriller",
+     "taste":["Blade Runner","The Matrix","Arrival","Ex Machina","Moon","Minority Report","Gattaca","Black Mirror","Westworld"],
+     "holdout":["Interstellar","Inception","Dark","Severance","Annihilation"]},
+    {"name":"crime-drama",
+     "taste":["Heat","Zodiac","Prisoners","Mindhunter","True Detective","Narcos","Sicario","Mystic River"],
+     "holdout":["Se7en","Breaking Bad","The Wire","Ozark","Gone Girl"]},
+    {"name":"animation-fantasy",
+     "taste":["Spirited Away","Princess Mononoke","Coco","Spider-Man: Into the Spider-Verse","Arcane","Avatar: The Last Airbender","How to Train Your Dragon","Kiki's Delivery Service"],
+     "holdout":["Howl's Moving Castle","Your Name","Castle in the Sky","My Neighbor Totoro","Grave of the Fireflies"]}
+  ]
+}

@@ -1,0 +1,754 @@
+[
+{
+"title": "Blade Runner",
+"type": "movie",
+"year": 1982,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 30
+},
+{
+"title": "The Matrix",
+"type": "movie",
+"year": 1999,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 8
+},
+{
+"title": "Arrival",
+"type": "movie",
+"year": 2016,
+"genres": [
+"scifi",
+"drama"
+],
+"popularity": 25
+},
+{
+"title": "Ex Machina",
+"type": "movie",
+"year": 2014,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 28
+},
+{
+"title": "Moon",
+"type": "movie",
+"year": 2009,
+"genres": [
+"scifi",
+"drama"
+],
+"popularity": 45
+},
+{
+"title": "Minority Report",
+"type": "movie",
+"year": 2002,
+"genres": [
+"scifi",
+"thriller",
+"crime"
+],
+"popularity": 32
+},
+{
+"title": "Gattaca",
+"type": "movie",
+"year": 1997,
+"genres": [
+"scifi",
+"drama"
+],
+"popularity": 40
+},
+{
+"title": "Black Mirror",
+"type": "tv",
+"year": 2011,
+"genres": [
+"scifi",
+"thriller",
+"drama"
+],
+"popularity": 22
+},
+{
+"title": "Westworld",
+"type": "tv",
+"year": 2016,
+"genres": [
+"scifi",
+"thriller",
+"drama"
+],
+"popularity": 26
+},
+{
+"title": "Interstellar",
+"type": "movie",
+"year": 2014,
+"genres": [
+"scifi",
+"drama"
+],
+"popularity": 11
+},
+{
+"title": "Inception",
+"type": "movie",
+"year": 2010,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 7
+},
+{
+"title": "Dark",
+"type": "tv",
+"year": 2017,
+"genres": [
+"scifi",
+"thriller",
+"mystery"
+],
+"popularity": 35
+},
+{
+"title": "Severance",
+"type": "tv",
+"year": 2022,
+"genres": [
+"scifi",
+"thriller",
+"mystery"
+],
+"popularity": 29
+},
+{
+"title": "Annihilation",
+"type": "movie",
+"year": 2018,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 50
+},
+{
+"title": "Heat",
+"type": "movie",
+"year": 1995,
+"genres": [
+"crime",
+"thriller"
+],
+"popularity": 24
+},
+{
+"title": "Zodiac",
+"type": "movie",
+"year": 2007,
+"genres": [
+"crime",
+"thriller",
+"mystery"
+],
+"popularity": 27
+},
+{
+"title": "Prisoners",
+"type": "movie",
+"year": 2013,
+"genres": [
+"crime",
+"thriller",
+"mystery"
+],
+"popularity": 23
+},
+{
+"title": "Mindhunter",
+"type": "tv",
+"year": 2017,
+"genres": [
+"crime",
+"thriller",
+"drama"
+],
+"popularity": 33
+},
+{
+"title": "True Detective",
+"type": "tv",
+"year": 2014,
+"genres": [
+"crime",
+"mystery",
+"drama"
+],
+"popularity": 21
+},
+{
+"title": "Narcos",
+"type": "tv",
+"year": 2015,
+"genres": [
+"crime",
+"drama"
+],
+"popularity": 20
+},
+{
+"title": "Sicario",
+"type": "movie",
+"year": 2015,
+"genres": [
+"crime",
+"thriller"
+],
+"popularity": 38
+},
+{
+"title": "Mystic River",
+"type": "movie",
+"year": 2003,
+"genres": [
+"crime",
+"drama",
+"mystery"
+],
+"popularity": 42
+},
+{
+"title": "Se7en",
+"type": "movie",
+"year": 1995,
+"genres": [
+"crime",
+"thriller",
+"mystery"
+],
+"popularity": 9
+},
+{
+"title": "Breaking Bad",
+"type": "tv",
+"year": 2008,
+"genres": [
+"crime",
+"drama",
+"thriller"
+],
+"popularity": 3
+},
+{
+"title": "The Wire",
+"type": "tv",
+"year": 2002,
+"genres": [
+"crime",
+"drama"
+],
+"popularity": 14
+},
+{
+"title": "Ozark",
+"type": "tv",
+"year": 2017,
+"genres": [
+"crime",
+"drama",
+"thriller"
+],
+"popularity": 19
+},
+{
+"title": "Gone Girl",
+"type": "movie",
+"year": 2014,
+"genres": [
+"crime",
+"thriller",
+"mystery"
+],
+"popularity": 18
+},
+{
+"title": "Spirited Away",
+"type": "movie",
+"year": 2001,
+"genres": [
+"animation",
+"fantasy"
+],
+"popularity": 12
+},
+{
+"title": "Princess Mononoke",
+"type": "movie",
+"year": 1997,
+"genres": [
+"animation",
+"fantasy"
+],
+"popularity": 34
+},
+{
+"title": "Coco",
+"type": "movie",
+"year": 2017,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 16
+},
+{
+"title": "Spider-Man: Into the Spider-Verse",
+"type": "movie",
+"year": 2018,
+"genres": [
+"animation",
+"scifi",
+"family"
+],
+"popularity": 17
+},
+{
+"title": "Arcane",
+"type": "tv",
+"year": 2021,
+"genres": [
+"animation",
+"fantasy",
+"drama"
+],
+"popularity": 31
+},
+{
+"title": "Avatar: The Last Airbender",
+"type": "tv",
+"year": 2005,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 15
+},
+{
+"title": "How to Train Your Dragon",
+"type": "movie",
+"year": 2010,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 36
+},
+{
+"title": "Kiki's Delivery Service",
+"type": "movie",
+"year": 1989,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 48
+},
+{
+"title": "Howl's Moving Castle",
+"type": "movie",
+"year": 2004,
+"genres": [
+"animation",
+"fantasy"
+],
+"popularity": 37
+},
+{
+"title": "Your Name",
+"type": "movie",
+"year": 2016,
+"genres": [
+"animation",
+"drama",
+"fantasy"
+],
+"popularity": 39
+},
+{
+"title": "Castle in the Sky",
+"type": "movie",
+"year": 1986,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 55
+},
+{
+"title": "My Neighbor Totoro",
+"type": "movie",
+"year": 1988,
+"genres": [
+"animation",
+"fantasy",
+"family"
+],
+"popularity": 41
+},
+{
+"title": "Grave of the Fireflies",
+"type": "movie",
+"year": 1988,
+"genres": [
+"animation",
+"drama",
+"war"
+],
+"popularity": 60
+},
+{
+"title": "The Shawshank Redemption",
+"type": "movie",
+"year": 1994,
+"genres": [
+"drama"
+],
+"popularity": 1
+},
+{
+"title": "The Godfather",
+"type": "movie",
+"year": 1972,
+"genres": [
+"crime",
+"drama"
+],
+"popularity": 2
+},
+{
+"title": "The Dark Knight",
+"type": "movie",
+"year": 2008,
+"genres": [
+"crime",
+"thriller"
+],
+"popularity": 4
+},
+{
+"title": "Pulp Fiction",
+"type": "movie",
+"year": 1994,
+"genres": [
+"crime",
+"drama"
+],
+"popularity": 5
+},
+{
+"title": "Forrest Gump",
+"type": "movie",
+"year": 1994,
+"genres": [
+"drama",
+"comedy"
+],
+"popularity": 6
+},
+{
+"title": "Fight Club",
+"type": "movie",
+"year": 1999,
+"genres": [
+"drama",
+"thriller"
+],
+"popularity": 10
+},
+{
+"title": "Goodfellas",
+"type": "movie",
+"year": 1990,
+"genres": [
+"crime",
+"drama"
+],
+"popularity": 13
+},
+{
+"title": "Gladiator",
+"type": "movie",
+"year": 2000,
+"genres": [
+"drama",
+"war"
+],
+"popularity": 43
+},
+{
+"title": "The Office",
+"type": "tv",
+"year": 2005,
+"genres": [
+"comedy"
+],
+"popularity": 44
+},
+{
+"title": "Parks and Recreation",
+"type": "tv",
+"year": 2009,
+"genres": [
+"comedy"
+],
+"popularity": 46
+},
+{
+"title": "Saving Private Ryan",
+"type": "movie",
+"year": 1998,
+"genres": [
+"war",
+"drama"
+],
+"popularity": 47
+},
+{
+"title": "Band of Brothers",
+"type": "tv",
+"year": 2001,
+"genres": [
+"war",
+"drama"
+],
+"popularity": 49
+},
+{
+"title": "Star Wars",
+"type": "movie",
+"year": 1977,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 51
+},
+{
+"title": "Alien",
+"type": "movie",
+"year": 1979,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 52
+},
+{
+"title": "Terminator 2: Judgment Day",
+"type": "movie",
+"year": 1991,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 53
+},
+{
+"title": "Jurassic Park",
+"type": "movie",
+"year": 1993,
+"genres": [
+"scifi",
+"thriller"
+],
+"popularity": 54
+},
+{
+"title": "Stranger Things",
+"type": "tv",
+"year": 2016,
+"genres": [
+"scifi",
+"thriller",
+"mystery"
+],
+"popularity": 56
+},
+{
+"title": "Dune",
+"type": "movie",
+"year": 2021,
+"genres": [
+"scifi",
+"drama"
+],
+"popularity": 57
+},
+{
+"title": "Casino",
+"type": "movie",
+"year": 1995,
+"genres": [
+"crime",
+"drama",
+"thriller"
+],
+"popularity": 58
+},
+{
+"title": "Reservoir Dogs",
+"type": "movie",
+"year": 1992,
+"genres": [
+"crime",
+"thriller"
+],
+"popularity": 59
+},
+{
+"title": "The Departed",
+"type": "movie",
+"year": 2006,
+"genres": [
+"crime",
+"thriller",
+"drama"
+],
+"popularity": 61
+},
+{
+"title": "Joker",
+"type": "movie",
+"year": 2019,
+"genres": [
+"crime",
+"drama",
+"thriller"
+],
+"popularity": 62
+},
+{
+"title": "Sherlock",
+"type": "tv",
+"year": 2010,
+"genres": [
+"crime",
+"mystery",
+"drama"
+],
+"popularity": 63
+},
+{
+"title": "Toy Story",
+"type": "movie",
+"year": 1995,
+"genres": [
+"animation",
+"family",
+"comedy"
+],
+"popularity": 64
+},
+{
+"title": "Finding Nemo",
+"type": "movie",
+"year": 2003,
+"genres": [
+"animation",
+"family"
+],
+"popularity": 65
+},
+{
+"title": "The Lion King",
+"type": "movie",
+"year": 1994,
+"genres": [
+"animation",
+"family",
+"drama"
+],
+"popularity": 66
+},
+{
+"title": "Up",
+"type": "movie",
+"year": 2009,
+"genres": [
+"animation",
+"family",
+"drama"
+],
+"popularity": 67
+},
+{
+"title": "Shrek",
+"type": "movie",
+"year": 2001,
+"genres": [
+"animation",
+"family",
+"comedy",
+"fantasy"
+],
+"popularity": 68
+},
+{
+"title": "Frozen",
+"type": "movie",
+"year": 2013,
+"genres": [
+"animation",
+"family",
+"fantasy"
+],
+"popularity": 69
+},
+{
+"title": "Harry Potter and the Philosopher's Stone",
+"type": "movie",
+"year": 2001,
+"genres": [
+"fantasy",
+"family"
+],
+"popularity": 70
+},
+{
+"title": "The Lord of the Rings: The Fellowship of the Ring",
+"type": "movie",
+"year": 2001,
+"genres": [
+"fantasy",
+"drama"
+],
+"popularity": 71
+},
+{
+"title": "Game of Thrones",
+"type": "tv",
+"year": 2011,
+"genres": [
+"fantasy",
+"drama"
+],
+"popularity": 72
+}
+]

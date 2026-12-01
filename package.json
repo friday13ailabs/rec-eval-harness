@@ -1,0 +1,13 @@
+{
+  "name": "rec-eval-harness",
+  "version": "0.1.0",
+  "description": "A small evaluation harness for taste-based recommenders: held-out recall, anti-hallucination check, popularity control.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "eval": "node src/cli.ts"
+  }
+}
